@@ -49,7 +49,7 @@
 
 
 
-**Project - Titan** is a state-of-the-art behavioral and relational credit risk assessment system written in Python and C++ with **CUDA** Optimization developed for the **Netrik ORBIT Hackathon (Track 0)**. The engine is engineered to capture complex financial dependencies through a hybrid architecture, transitioning from traditional isolation-based models to **Spatio-Temporal Graph Attention Networks (ST-GAT)** alongside highly optimized Multi-layer Perceptrons.
+**Project - Titan** is a state-of-the-art behavioral and relational credit risk assessment system written in Python and C++ with **CUDA** Optimization. The engine is engineered to capture complex financial dependencies through a hybrid architecture, transitioning from traditional isolation-based models to **Spatio-Temporal Graph Attention Networks (ST-GAT)** alongside highly optimized Multi-layer Perceptrons.
 
 Titan V11 achieves a verified **99.77% AUC** and **96% accuracy** by mapping "network effects"—risks across co-borrower and family networks that traditional models often miss, alongside deep behavioral encodings.
 
