@@ -1,0 +1,107 @@
+{
+  "total_models": 23,
+  "models": {
+    "ensemble_model_best.pt": {
+      "size_mb": 0.45,
+      "type": "PyTorch"
+    },
+    "ensemble_model_v2_best.pt": {
+      "size_mb": 0.46,
+      "type": "PyTorch"
+    },
+    "TitanV11_cpu_best.pt": {
+      "size_mb": 0.06,
+      "type": "PyTorch"
+    },
+    "TitanV11_cpu_massive_best.pt": {
+      "size_mb": 0.06,
+      "type": "PyTorch"
+    },
+    "TitanV11_cuda_best.pt": {
+      "size_mb": 0.06,
+      "type": "PyTorch"
+    },
+    "TitanV11_cuda_massive_best.pt": {
+      "size_mb": 0.06,
+      "type": "PyTorch"
+    },
+    "TitanV11_fp16.pt": {
+      "size_mb": 0.03,
+      "type": "PyTorch"
+    },
+    "TitanV11_pretrained.pt": {
+      "size_mb": 0.06,
+      "type": "PyTorch"
+    },
+    "TitanV1_cpu_best.pt": {
+      "size_mb": 0.06,
+      "type": "PyTorch"
+    },
+    "TitanV1_cuda_best.pt": {
+      "size_mb": 0.06,
+      "type": "PyTorch"
+    },
+    "TitanV2_cpu_best.pt": {
+      "size_mb": 0.12,
+      "type": "PyTorch"
+    },
+    "TitanV2_cuda_best.pt": {
+      "size_mb": 0.12,
+      "type": "PyTorch"
+    },
+    "TitanV5_cpu_best.pt": {
+      "size_mb": 0.06,
+      "type": "PyTorch"
+    },
+    "TitanV5_cuda_best.pt": {
+      "size_mb": 0.06,
+      "type": "PyTorch"
+    },
+    "TitanV6_cpu_best.pt": {
+      "size_mb": 0.15,
+      "type": "PyTorch"
+    },
+    "TitanV6_cpu_massive_best.pt": {
+      "size_mb": 0.15,
+      "type": "PyTorch"
+    },
+    "TitanV6_cuda_best.pt": {
+      "size_mb": 0.15,
+      "type": "PyTorch"
+    },
+    "TitanV6_cuda_massive_best.pt": {
+      "size_mb": 0.15,
+      "type": "PyTorch"
+    },
+    "titan_90.pt": {
+      "size_mb": 0.2,
+      "type": "PyTorch"
+    },
+    "titan_graph_engine.pt": {
+      "size_mb": 0.24,
+      "type": "PyTorch"
+    },
+    "titan_v4_native.pt": {
+      "size_mb": 0.27,
+      "type": "PyTorch"
+    },
+    "titan_v4_skeleton.pt": {
+      "size_mb": 0.27,
+      "type": "PyTorch"
+    },
+    "titan_v4_trained.pt": {
+      "size_mb": 0.2,
+      "type": "PyTorch"
+    },
+    "TitanV11_int8.onnx": {
+      "size_mb": 0.02,
+      "type": "ONNX"
+    },
+    "TitanV11_optimized.onnx": {
+      "size_mb": 0.06,
+      "type": "ONNX"
+    }
+  },
+  "preprocessors": 2,
+  "onnx_models": 2
+}

@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: project
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: joblib>=1.5.3
+Requires-Dist: langchain-community>=0.4.1
+Requires-Dist: lime>=0.2.0.1
+Requires-Dist: matplotlib>=3.10.8
+Requires-Dist: onnx>=1.20.1
+Requires-Dist: onnxruntime>=1.24.2
+Requires-Dist: onnxscript>=0.6.2
+Requires-Dist: pandas>=3.0.1
+Requires-Dist: scikit-learn>=1.8.0
+Requires-Dist: seaborn>=0.13.2
+Requires-Dist: setuptools>=82.0.0
+Requires-Dist: shap>=0.49.1
+Requires-Dist: torch>=2.10.0
+Requires-Dist: torch-geometric>=2.7.0
+Requires-Dist: transformers>=5.2.0

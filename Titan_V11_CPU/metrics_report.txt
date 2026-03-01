@@ -1,0 +1,12 @@
+Validation Classification Report
+================================
+              precision    recall  f1-score   support
+
+         0.0       1.00      0.94      0.97      4901
+         1.0       0.89      0.99      0.94      2222
+
+    accuracy                           0.96      7123
+   macro avg       0.94      0.97      0.95      7123
+weighted avg       0.96      0.96      0.96      7123
+
+Validation ROC-AUC: 0.9977
